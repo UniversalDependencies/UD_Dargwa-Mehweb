@@ -32,6 +32,9 @@ Whe thank the Linguistic Convergence Laboratory (HSE University) and especially 
 
 # Changelog
 
+* 2027-05-15 v2.20
+  * Removed redundant quotes in MISC and enclosing dots in XPOS; plain single quotes in translate_en.
+
 * 2026-11-15 v2.19  
   * Initial release in Universal Dependencies  
 
